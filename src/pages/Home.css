@@ -1,0 +1,173 @@
+/* ===== GENERAL ===== */
+.home {
+  width: 100%;
+  overflow-x: hidden;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ===== ABOUT PREVIEW ===== */
+.about-preview {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(to right, #e8f5e9, #f1f8e9);
+}
+
+.about-preview h2 {
+  font-size: 32px;
+  margin-bottom: 15px;
+  color: #2e7d32;
+}
+
+.about-preview p {
+  max-width: 700px;
+  margin: auto;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #555;
+}
+
+/* ================= MODERN CATEGORIES ================= */
+
+.modern-categories {
+  padding: 100px 10%;
+  text-align: center;
+  background: #f8fff9;
+}
+
+.modern-category-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 50px;
+  flex-wrap: wrap;
+}
+
+.modern-card {
+  position: relative;
+  width: 300px;
+  height: 380px;
+  border-radius: 20px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: 0.4s ease;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.modern-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.4s ease;
+}
+
+.modern-card:hover img {
+  transform: scale(1.1);
+}
+
+.card-overlay {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: 20px;
+  background: linear-gradient(transparent, rgba(0,0,0,0.8));
+  color: white;
+  text-align: left;
+}
+
+/* ================= MODERN FEATURES ================= */
+
+.modern-features {
+  padding: 100px 10%;
+  text-align: center;
+  background: linear-gradient(135deg, #2d6a4f, #1b4332);
+  color: white;
+}
+
+.modern-features-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 50px;
+  flex-wrap: wrap;
+}
+
+.glass-card {
+  backdrop-filter: blur(10px);
+  background: rgba(255,255,255,0.1);
+  padding: 30px;
+  border-radius: 20px;
+  width: 250px;
+  font-size: 18px;
+  transition: 0.3s ease;
+}
+
+.glass-card:hover {
+  transform: translateY(-10px);
+  background: rgba(255,255,255,0.2);
+}
+
+/* ================= MODERN CTA ================= */
+
+.modern-cta {
+  padding: 100px 10%;
+  text-align: center;
+  background: linear-gradient(135deg, #52b788, #2d6a4f);
+  color: white;
+}
+
+.modern-cta-btn {
+  margin-top: 20px;
+  padding: 14px 35px;
+  border: none;
+  border-radius: 30px;
+  background: white;
+  color: #2d6a4f;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.modern-cta-btn:hover {
+  transform: scale(1.05);
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 768px) {
+
+  .about-preview h2,
+  .featured-section h2,
+  .features-section h2,
+  .cta-section h2 {
+    font-size: 24px;
+  }
+
+  .feature-card {
+    width: 90%;
+  }
+
+  .cta-btn {
+    width: 80%;
+  }
+}
+/* Dark Mode Home */
+body.dark .about-preview {
+  background: #1e1e1e;
+}
+
+body.dark .feature-card {
+  background: #2a2a2a;
+  color: white;
+}
+
+body.dark .features-section {
+  background: #121212;
+}
+
+body.dark .feature-box {
+  background: #2a2a2a;
+  color: white;
+}
+
+body.dark .cta-section {
+  background: linear-gradient(to right, #1b5e20, #2e7d32);
+}

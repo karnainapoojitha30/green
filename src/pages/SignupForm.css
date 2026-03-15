@@ -1,0 +1,75 @@
+/* Background */
+.signup-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #1b5e20;
+}
+
+/* Card */
+.signup-card {
+  background-color: #e6d48c;
+  padding: 40px 30px;
+  width: 320px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+/* Title */
+.signup-card h2 {
+  color: #1b5e20;
+  margin-bottom: 25px;
+}
+
+/* Inputs */
+.input-group {
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.input-group input {
+  width: 100%;
+  border: none;
+  border-bottom: 2px solid #1b5e20;
+  background: transparent;
+  padding: 8px 5px;
+  outline: none;
+  font-size: 14px;
+}
+
+/* Eye icon */
+.password-group .eye {
+  position: absolute;
+  right: 5px;
+  top: 8px;
+  cursor: pointer;
+}
+
+/* Button */
+.signup-btn {
+  width: 100%;
+  padding: 10px;
+  background-color: #1b5e20;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.signup-btn:hover {
+  background-color: #145a1a;
+}
+
+/* Login text */
+.login-text {
+  margin-top: 15px;
+  font-size: 13px;
+}
+
+.login-text a {
+  color: #1b5e20;
+  font-weight: bold;
+  text-decoration: none;
+}

@@ -1,0 +1,165 @@
+/* Full Page */
+.about-page {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(to bottom, #f0fff4, #e6fff2);
+  overflow-x: hidden;
+}
+
+/* ================= HERO SECTION ================= */
+
+.about-hero {
+  height: 90vh;
+  background: linear-gradient(
+      rgba(0, 50, 30, 0.75),
+      rgba(0, 0, 0, 0.65)
+    ),
+    url("https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&fit=crop&w=1600&q=80")
+      no-repeat center center/cover;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.about-hero h1 {
+  font-size: 60px;
+  margin-bottom: 20px;
+  animation: fadeUp 1s ease forwards;
+}
+
+.about-hero p {
+  font-size: 22px;
+  max-width: 700px;
+  line-height: 1.6;
+  animation: fadeUp 1.5s ease forwards;
+}
+
+/* ================= MISSION ================= */
+
+.mission-section {
+  display: flex;
+  justify-content: center;
+  padding: 100px 10%;
+}
+
+.mission-card {
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(15px);
+  padding: 50px;
+  border-radius: 25px;
+  max-width: 800px;
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+  transition: 0.4s ease;
+}
+
+.mission-card:hover {
+  transform: translateY(-10px);
+}
+
+.mission-card h2 {
+  color: #2e7d32;
+  margin-bottom: 20px;
+}
+
+.mission-card p {
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+/* ================= FEATURES ================= */
+
+.about-features {
+  padding: 100px 10%;
+  text-align: center;
+}
+
+.about-features h2 {
+  font-size: 40px;
+  margin-bottom: 60px;
+  color: #2e7d32;
+}
+
+.about-features-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.about-feature-box {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  font-size: 18px;
+  font-weight: 500;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: 0.4s ease;
+}
+
+.about-feature-box:hover {
+  background: #2e7d32;
+  color: white;
+  transform: scale(1.05);
+}
+
+/* ================= VISION ================= */
+
+.vision-section {
+  padding: 120px 10%;
+  background: linear-gradient(to right, #1b5e20, #2e7d32);
+  color: white;
+  text-align: center;
+}
+
+.vision-content {
+  max-width: 800px;
+  margin: auto;
+}
+
+.vision-content h2 {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.vision-content p {
+  font-size: 20px;
+  line-height: 1.8;
+}
+
+/* ================= ANIMATION ================= */
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+  .about-hero h1 {
+    font-size: 36px;
+  }
+
+  .about-hero p {
+    font-size: 18px;
+  }
+
+  .mission-card {
+    padding: 30px;
+  }
+
+  .about-features h2,
+  .vision-content h2 {
+    font-size: 30px;
+  }
+}

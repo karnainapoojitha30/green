@@ -1,0 +1,39 @@
+.reminder-container {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.reminder-form {
+  margin: 30px 0;
+}
+
+.reminder-form input {
+  padding: 10px;
+  margin: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.reminder-form button {
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: none;
+  background-color: #2e7d32;
+  color: white;
+  cursor: pointer;
+}
+
+.reminder-list {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.reminder-card {
+  padding: 15px;
+  width: 200px;
+  border-radius: 10px;
+  background-color: #f1fff1;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}

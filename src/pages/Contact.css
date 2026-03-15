@@ -1,0 +1,135 @@
+/* Main Container */
+.contact-container {
+  padding: 60px 10%;
+  background: #f5f7f6;
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Title */
+.contact-title {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 40px;
+  color: #2e7d32;
+}
+
+/* Layout */
+.contact-content {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+/* Contact Info Section */
+.contact-info {
+  flex: 1;
+  min-width: 280px;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+}
+
+.contact-info h2 {
+  margin-bottom: 15px;
+  color: #2e7d32;
+}
+
+.contact-info p {
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Info Items */
+.info-item {
+  margin-top: 20px;
+}
+
+.info-item strong {
+  color: #333;
+}
+
+.info-item p {
+  margin: 5px 0 0;
+}
+
+/* Contact Form Section */
+.contact-form {
+  flex: 1;
+  min-width: 280px;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+}
+
+.contact-form h2 {
+  margin-bottom: 20px;
+  color: #2e7d32;
+}
+
+/* Form Inputs */
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #2e7d32;
+}
+
+/* Button */
+.contact-form button {
+  padding: 12px;
+  background: #2e7d32;
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  background: #1b5e20;
+}
+
+.whatsapp-contact{
+  margin-top:20px;
+}
+
+.whatsapp-btn{
+  display:inline-block;
+  background:#25D366;
+  color:white;
+  padding:12px 20px;
+  border-radius:30px;
+  text-decoration:none;
+  font-weight:500;
+  transition:0.3s;
+}
+
+.whatsapp-btn:hover{
+  background:#1ebe5d;
+  transform:translateY(-2px);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .contact-content {
+    flex-direction: column;
+  }
+}

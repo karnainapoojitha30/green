@@ -1,0 +1,132 @@
+/* .favourites {
+  padding: 80px 10%;
+  text-align: center;
+  background: linear-gradient(to bottom, #f0fff4, #e8f5e9);
+  min-height: 100vh;
+}
+
+.fav-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(50px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.fav-card {
+  background: white;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  transition: 0.4s ease;
+}
+
+.fav-card img {
+  width: 16%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin-bottom: 15px;
+}
+
+.fav-card:hover {
+  transform: translateY(-10px);
+}
+
+.remove-btn {
+  background: #e53935;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 20px;
+  color: white;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.clear-btn {
+  background: #2e7d32;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 25px;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+.fav-count {
+  margin-top: 10px;
+  font-weight: 500;
+} */
+
+
+
+.favourites {
+  padding: 80px 10%;
+  text-align: center;
+  background: linear-gradient(to bottom, #f0fff4, #e8f5e9);
+  min-height: 100vh;
+}
+
+.fav-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  margin-top: 40px;
+}
+
+/* CARD */
+.fav-card {
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.08);
+  padding: 15px;
+  text-align: center;
+  height: 320px; /* fixed height so all cards same */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* IMAGE */
+.fav-card img {
+  width: 100%;
+  height: 150px;        /* fixed image height */
+  object-fit: cover;    /* crop image but keep box same */
+  border-radius: 12px;
+}
+
+/* TEXT */
+.fav-card h3 {
+  font-size: 18px;
+  margin: 8px 0 4px;
+}
+
+.fav-card p {
+  font-size: 14px;
+  color: #555;
+}
+
+/* BUTTON */
+.remove-btn {
+  background: #e53935;
+  border: none;
+  padding: 7px 15px;
+  border-radius: 20px;
+  color: white;
+  cursor: pointer;
+}
+
+/* CLEAR BUTTON */
+.clear-btn {
+  background: #2e7d32;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 25px;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+.fav-count {
+  margin-top: 10px;
+  font-weight: 500;
+}
